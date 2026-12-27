@@ -1,5 +1,7 @@
 # P4StreamSwitcher
 
+[Read about P4StreamSwitcher in English on mzsh.me](https://mzsh.me/g/en/works/p4-stream-switcher/)
+
 [在 mzsh.me 查看 P4StreamSwitcher 的介绍](https://mzsh.me/g/works/p4-stream-switcher/)
 
 > 本工具为个人开发使用，仅支持深度为 2 的 P4 Stream 结构（如 `//depot/project/branch`）。如有其他需求请自行修改源码。
